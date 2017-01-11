@@ -30,3 +30,5 @@ The following never appear in the URL, but are used internally (and in GA):
 # Exporting raw data
 
 The ability to export events data is limited. Via Google Analytics, it allows you to export up to 5000 rows of data.  To get the data, go to *Behaviour > Events > Overview*, and drill down to the `search_button` Event Category. Select *Event Label* as the *Primary Dimension*, and use the drop box at the bottom to show 5000 rows. You can then *Export* this data with a button at the top of the page.
+
+By selecting different, non-overlapping date windows for the data, you can pull together a full set of data, if you have enough time...
