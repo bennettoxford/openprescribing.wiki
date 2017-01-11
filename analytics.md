@@ -1,8 +1,8 @@
 # Page tracking
 
-In addition to standard page tracking, when an analysis is performed, a dummy page `/analyse_dummy_search` is also hit. The purpose of this is to allow us to use the search analysis function in Google Analytics.
+In addition to standard page tracking, when an analysis is performed, a dummy page `/analyse_dummy_search` is also hit. The purpose of this is to allow us to use the search analysis function in Google Analytics; however, it also has the effect of increasing total page hits, so it is currently disabled via a filter in our Analytics setting (since Jan 11 2016).
 
-Our main analytics account is set up to recognise `numIds`,`orgIds`,`denom` and `denomIds` as search parameters, and `org` as a Category for the search (see below for definitions).
+It was set up to recognise `numIds`,`orgIds`,`denom` and `denomIds` as search parameters, and `org` as a Category for the search (see below for definitions).
 
 # Google events
 
