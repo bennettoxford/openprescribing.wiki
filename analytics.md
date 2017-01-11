@@ -24,7 +24,7 @@ The hash data after the `#` in the URL is as follows:
 
 The following never appear in the URL, but are used internally (and in GA):
 
-* `source`: `button` or `pageload` (i.e. did someone click the button, or follow a link?)
+* `source`: `button` or `pageload` (i.e. did someone click the button, or follow a link?). **Note**: this was only added around July 2016 so will not apply to data before then
 * `num`: never appears in URL, but 'chemical' internally
 
 # Exporting raw data
