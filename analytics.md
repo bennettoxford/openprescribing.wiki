@@ -34,4 +34,6 @@ The ability to export events data is limited. Via Google Analytics, it allows yo
 By selecting different, non-overlapping date windows for the data, you can pull together a full set of data, if you have enough time...
 
 # Email tracking
-Analytics events in the category "email" are triggered every time a mailgun webhook is executed. At the moment they are not appearing in the data; this is under investigation
+Analytics events in the category "email" are triggered every time a mailgun webhook is executed. At the moment they are not appearing in the data; this is under investigation.
+
+However, all emails are also logged to `mail-signals.log`.
