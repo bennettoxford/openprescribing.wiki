@@ -33,6 +33,20 @@ The ability to export events data is limited. Via Google Analytics, it allows yo
 
 By selecting different, non-overlapping date windows for the data, you can pull together a full set of data, if you have enough time...
 
+# User-ID tracking
+When ever anyone is logged in, we assign them a unique user id which doesn't change over time. In practice, apart from OpenPrescribing admins, the only other users who log in are email alert users, who are logged in automatically when they follow links in their emails (there's no indication to the user that they're logged in, incidentally).
+
+Such users can be tracked in a special way in Google Analytics -- in particular, we can track them across devices, so someone who follows a link in their email and in a tablet will appear as the same user.
+
+Because user accounts are unique to *emails* rather than *users*, in practice this is of limited use! But it could be used, in principle, to estimate the practice of email-sharing, by comparing single "users" with different geographic locations.
+
+This user-id data is only visible in a special kind of "View", and is documented [here](https://support.google.com/analytics/answer/3123669?hl=en).  The view in question on our account is named "User-ID View".
+
+Note that in addition to page views, email events (email delivery, opens, and clicks) are also tracked using this technique, so the absolute number of (e.g.) sessions will appear greater in the User-ID view.
+
+Finally, at the time of writing, this view is unreliable due to caching, so should not be used.
+
+
 # Email tracking
 Analytics events in the category "email" are triggered every time a mailgun webhook is executed. At the moment they are not appearing in the data; this is under investigation.
 
