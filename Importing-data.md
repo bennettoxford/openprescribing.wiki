@@ -21,6 +21,8 @@ Once all such data sources have been fetched, the pipeline should run to complet
 
 When the pipeline has finished, a message will be sent to Slack.
 
+A couple of manual tasks remain:
+
 ### Committing the changes to the smoke tests
 
 On largeweb2, run:
