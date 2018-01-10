@@ -29,6 +29,8 @@ If an incorrect data file has been downloaded, the file should be deleted from t
 
 For converters and importers, remove the relevant references in `log.json`.
 
+Instructions for reversing reversible tasks are below.  Other tasks (eg `import_hscic_practices`) may not be reversible, since the data they create does not have a corresponding month.
+
 ### `convert_hscic_prescribing`
 
 This task:
