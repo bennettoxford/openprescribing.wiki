@@ -32,16 +32,6 @@ On largeweb2, run:
     git commit -m "Update smoke tests for {year}_{month}"
     git push
 
-### Running the NCSO manual reconciliation
-
-On largeweb2, run:
-
-    cd /webapps/openprescribing/openprescribing/
-    . ../.venv/bin/activate
-    python manage.py reconcile_ncso_concessions --settings=openprescribing.settings.production
-
-and follow the instructions.
-
 ## Failure
 
 If the import fails, a message will be sent to Slack.
