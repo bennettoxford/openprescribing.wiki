@@ -29,7 +29,17 @@ page.onResourceRequested = function(request) {
   }
 };
 
+page.onCallback = function(data){
+  if (data.type === "exit") {
+    phantom.exit();
+  }
+};
+
 page.open(url, function(status) {
-  phantom.exit();
+  page.evaluate(function(){
+    setTimeout(function(){
+      window.callPhantom({type: "exit"});
+    }, 3000);
+  });
 });
 ```
