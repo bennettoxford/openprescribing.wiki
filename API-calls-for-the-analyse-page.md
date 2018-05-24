@@ -96,3 +96,42 @@ Here's a list of the API calls that get made when showing different charts on th
    * https://openprescribing.net/api/1.0/spending_by_practice/?format=json&code=0703021Q0BB&org=11M
    * https://openprescribing.net/api/1.0/org_details/?format=json&org_type=practice&keys=star_pu.oral_antibacterials_item&org=11M
    * https://openprescribing.net/api/1.0/org_location/?format=json&org_type=practice&q=11M,
+
+This was generated with the following:
+
+```
+import subprocess
+
+numerators = [
+    ('cerazette', 'numIds=0703021Q0BB'),
+]
+
+denominators = [
+    ('nothing', 'denom=nothing'),
+    ('desogestrel', 'denomIds=0703021Q0'),
+    ('total list size', 'denom=total_list_size'),
+    ('STAR-PUs', 'denom=star_pu.oral_antibacterials_item'),
+]
+
+highlights = [
+    ('nothing', 'org=CCG'),
+    ('a CCG', 'org=CCG&orgIds=11M'),
+    ('practices in a CCG', 'org=practice&orgIds=11M'),
+    ('one practice in a CCG', 'org=practice&orgIds=L84613'),
+]
+
+pages = {}
+
+for numerator in numerators:
+    for denominator in denominators:
+        for highlight in highlights:
+            title = f'{numerator[0]} vs {denominator[0]}, highlighting {highlight[0]}'
+            url = f'https://openprescribing.net/analyse/#{highlight[1]}&{numerator[1]}&{denominator[1]}&selectedTab=summary'
+            print(f'* [{title}]({url})')
+
+            output = subprocess.check_output(['phantomjs', 'show-api-calls.js', url])
+            api_calls = output.decode('utf8').splitlines()
+
+            for call in api_calls:
+                print(f'   * {call}')
+```
