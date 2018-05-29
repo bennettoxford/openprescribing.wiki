@@ -14,6 +14,6 @@ The hierarchy is as follows:
 
 We have pages showing the trends for all levels of the hierarchy from chapter to chemical, linked to above.
 
-The [analyse page](https://openprescribing.net/analyse/) can provide breakdowns of prescribing at all levels of the BNF hierarchy apart from subparagraph.
+The [analyse page](https://openprescribing.net/analyse/) can provide breakdowns of prescribing at all levels of the BNF hierarchy apart from subparagraph.  (There is an [issue](https://github.com/ebmdatalab/openprescribing/issues/42/) about this.)
 
 The monthly prescribing data that we import has one row per presentation per practice, with quantity and number of items prescribed (these are different), and cost.  This data is then transformed (via BigQuery) and loaded into the `frontend_prescription_YYYYMM` table, and aggregated into the `vw__` tables and measure tables.
