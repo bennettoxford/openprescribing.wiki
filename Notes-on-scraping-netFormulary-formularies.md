@@ -21,4 +21,4 @@ For example:
 
 So issues around scraping include:
 - even if we can't get perfect DM+D match, can we match drug names?
-- do they have a clear data structure around indication (i.e. can we easily find "this page and list of names drugs is about treatment of hypertension"?
+- do they have a clear data structure around indication (i.e. can we easily find "this page and list of named drugs is about treatment of hypertension"?)
