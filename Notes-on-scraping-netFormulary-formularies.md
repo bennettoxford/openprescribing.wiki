@@ -11,3 +11,14 @@ Actually accessing the data in order to scrape it should be straightforward.  Ea
 For instance, here is the [chapter 12 for Bucks](http://www.bucksformulary.nhs.uk/chaptersSubDetails.asp?FormularySectionID=12&FC=1).
 
 The data is in HTML tables and the HTML data for each drug seems to be structured in the same way.
+
+### Use cases
+There are various things it would be nice to be able to do. 
+
+For example: 
+- what is the agreement / disagreement among formularies on specific named antidepressants, or antihypertensives.
+- what is the concordance between recommended drugs, and prescribed drugs, within CCG.
+
+So issues around scraping include:
+- even if we can't get perfect DM+D match, can we match drug names?
+- do they have a clear data structure around indication (i.e. can we easily find "this page and list of names drugs is about treatment of hypertension"?
