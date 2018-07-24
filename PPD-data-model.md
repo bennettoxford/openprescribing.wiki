@@ -1,3 +1,17 @@
+# MDR, dm+d, and CDR
+
+The MDR is the legacy database on which dispenser payments is based.  It most notably is mapped to BNF code only, which makes it hard to make use of the rich metadata available in the publicly-available **dm+d** NHS database.  It also has a restriction of 40 characters on the BNF Name field.
+
+dm+d is itself generated from CDR, which is the next-generation payments database that's been in development for around a decade.
+
+# CDR notes
+
+## BNF Code mappings
+
+We can map from PPD data (which is supplied in MDR format) to dm+d via a mapping which is updated by NHSBSA every quarter.  As dm+d is updated monthly, this means it's possible for some actively prescribed dm+d products to have no corresponding BNF Code mapped.
+
+# MDR field notes
+
 ## What is `quantity`?
 
 * Broken bulk: [not reflected in quantity number](https://contactcentreservices.nhsbsa.nhs.uk/selfnhsukokb/AskUs_PS/en-gb/7830/incorrect-payments/17457/why-is-a-claim-for-broken-bulk-on-an-expensive-item-incorrectly-paid-or-missing-from-my-payment)
