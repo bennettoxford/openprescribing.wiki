@@ -164,6 +164,73 @@ FULL OUTER JOIN ampp_counts ON vmpp_counts.vpid = ampp_counts.vpid
 WHERE vmpp_count = 0 OR amp_count = 0 OR ampp_count = 0
 ```
 
+## Not an invariant
+
+### Every pair of VMPP/AMP has a single AMPP
+
+That is, some pairs of VMPP/AMP have multiple AMPPs.
+
+There are 157 such pairs, involving 112 VMPs, 121 VMPPs, 152 AMPs, and 319 AMPPs.
+
+Of these pairs, 34 only have one valid AMPP.
+
+For the remaining 123, 24 are straight up duplicates.  See [Atorvastatin 20mg tablets (Dowelhurst Ltd)](http://dmd.medicines.org.uk/DesktopDefault.aspx?AMP=5451011000001107) for an example.
+
+The remaining 99 have differing fields as follows:
+
+| count | differing fields
+| - | -
+| 41 | nm, subp, disccd, discdt
+| 35 | nm, subp
+| 13 | nm, subp, discdt
+| 3 | discdt
+| 2 | disccd, discdt
+| 2 | nm, subp, disccd
+| 2 | nm, legal_catcd, subp, disccd, discdt
+| 1 | legal_catcd, disccd, discdt
+
+In the majority of these cases, the AMPPs correspond to different subpacks (that's the `subp` field).
+
+For instance:
+
+```
+# SELECT nm, subp FROM dmd_ampp WHERE vppid = 8080811000001103 AND apid = 8075911000001106;
+┌───────────────────────────────────────────────────────────────────────────────────────────────┬────────────────┐
+│                                              nm                                               │      subp      │
+├───────────────────────────────────────────────────────────────────────────────────────────────┼────────────────┤
+│ Visipaque 320 solution for injection 100ml bottles (Amersham Health) 10 bottle plastic bottle │ plastic bottle │
+│ Visipaque 320 solution for injection 100ml bottles (Amersham Health) 10 bottle glass bottle   │ glass bottle   │
+└───────────────────────────────────────────────────────────────────────────────────────────────┴────────────────┘
+```
+
+or
+
+```
+# select nm, subp from dmd_ampp where vppid = 34610211000001106 and apid = 34610311000001103;
+┌──────────────────────────────────────────────────────────────────────────────────┬─────────────────┐
+│                                        nm                                        │      subp       │
+├──────────────────────────────────────────────────────────────────────────────────┼─────────────────┤
+│ Ravicti 1.1g/ml oral liquid (Swedish Orphan Biovitrum Ltd) 25 ml 7 x 5ml syringe │ 7 x 5ml syringe │
+│ Ravicti 1.1g/ml oral liquid (Swedish Orphan Biovitrum Ltd) 25 ml 7 x 3ml syringe │ 7 x 3ml syringe │
+│ Ravicti 1.1g/ml oral liquid (Swedish Orphan Biovitrum Ltd) 25 ml 7 x 1ml syringe │ 7 x 1ml syringe │
+│ Ravicti 1.1g/ml oral liquid (Swedish Orphan Biovitrum Ltd) 25 ml                 │ ¤               │
+└──────────────────────────────────────────────────────────────────────────────────┴─────────────────┘
+```
+
+In the other 6 cases, there are two AMPP records for what is apparently the same thing, but with differing details about discontinuation.  See for instance [this](http://dmd.medicines.org.uk/DesktopDefault.aspx?AMPP=21751211000001109&toc=nofloat) and [this](http://dmd.medicines.org.uk/DesktopDefault.aspx?AMPP=21751311000001101&toc=nofloat).
+
+```
+CREATE MATERIALIZED VIEW dmd_vmpp_amp_dups AS
+SELECT vppid,
+       apid,
+       COUNT(*)
+FROM dmd_ampp
+GROUP BY vppid,
+         apid
+HAVING COUNT(*) > 1
+ORDER BY COUNT(*);
+```
+
 ## Thinking about the objects belonging to a VMP
 
 I have found it helpful to think of the structure of the data by thinking just about the objects belonging to a single VMP.  These objects can be arranged in a 2-dimensional table, with VMPPs as the column headings, AMPs as the row headings, and AMPPs in the table cells.
