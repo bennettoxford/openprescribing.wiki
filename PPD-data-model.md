@@ -189,7 +189,7 @@ The remaining 99 have differing fields as follows:
 | 2 | nm, legal_catcd, subp, disccd, discdt
 | 1 | legal_catcd, disccd, discdt
 
-In the majority of these cases, the AMPPs correspond to different subpacks (that's the `subp` field).
+In the majority of these cases, the AMPPs correspond to different sub-packs (that's the `subp` field).
 
 For instance:
 
