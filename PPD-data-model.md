@@ -36,7 +36,7 @@ VMPs, AMPs, VMPPs, and AMPPs are the main objects in the dm+d data model.
 
 This is quoted directly from the documentation above:
 
-* The **Virtual Medicinal Product** (VMP) describes the generic title for a product including the form and strength, for example [Atenolol 100mg tablets](dmd.medicines.org.uk/DesktopDefault.aspx?VMP=318421004).
+* The **Virtual Medicinal Product** (VMP) describes the generic title for a product including the form and strength, for example [Atenolol 100mg tablets](http://dmd.medicines.org.uk/DesktopDefault.aspx?VMP=318421004).
 
 * The **Virtual Medicinal Product Pack** (VMPP) describes the generic title for a generic or proprietary product pack which is known to have been available. The description includes the pack size, for example [Atenolol 100mg tablets 28 tablet](http://dmd.medicines.org.uk/DesktopDefault.aspx?VMPP=1165211000001106).
 
