@@ -119,9 +119,11 @@ INNER JOIN dmd_vmpp ON dmd_ampp.vppid = dmd_vmpp.vppid
 WHERE dmd_amp.vpid != dmd_vmpp.vpid;
 ```
 
-### Every diamond is complete
+### Every diamond is (almost) complete
 
 That is, every VMP has at least one VMPP, AMP, and AMPP.
+
+All AMPs have at least one AMPP.  And All but 3 VMPPs have at least one AMPP.
 
 ```
 WITH
