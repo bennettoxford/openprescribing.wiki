@@ -126,44 +126,14 @@ That is, every VMP has at least one VMPP, AMP, and AMPP.
 All AMPs have at least one AMPP.  And All but 3 VMPPs have at least one AMPP.
 
 ```
-WITH
-  vmpp_counts AS (
-    SELECT
-      dmd_vmp.vpid,
-      COUNT(dmd_vmpp.*) AS vmpp_count
-    FROM dmd_vmp
-    INNER JOIN dmd_vmpp ON dmd_vmp.vpid = dmd_vmpp.vpid
-    GROUP BY dmd_vmp.vpid
-  ),
-
-  amp_counts AS (
-    SELECT
-      dmd_vmp.vpid,
-      COUNT(dmd_amp.*) AS amp_count
-    FROM dmd_vmp
-    INNER JOIN dmd_amp ON dmd_vmp.vpid = dmd_amp.vpid
-    GROUP BY dmd_vmp.vpid
-  ),
-
-  ampp_counts AS (
-    SELECT
-      dmd_vmp.vpid,
-      COUNT(dmd_ampp.*) AS ampp_count
-    FROM dmd_vmp
-    INNER JOIN dmd_vmpp ON dmd_vmp.vpid = dmd_vmpp.vpid
-    INNER JOIN dmd_ampp ON dmd_vmpp.vppid = dmd_ampp.vppid
-    GROUP BY dmd_vmp.vpid
-  )
-
-SELECT
-  vmpp_counts.vpid,
-  COALESCE(vmpp_count, 0) AS vmpp_count,
-  COALESCE(amp_count, 0) AS amp_count,
-  COALESCE(ampp_count, 0) AS ampp_count
-FROM vmpp_counts
-FULL OUTER JOIN amp_counts ON vmpp_counts.vpid = amp_counts.vpid
-FULL OUTER JOIN ampp_counts ON vmpp_counts.vpid = ampp_counts.vpid
-WHERE vmpp_count = 0 OR amp_count = 0 OR ampp_count = 0
+# (SELECT vppid FROM dmd_vmpp) EXCEPT (SELECT DISTINCT(vppid) FROM dmd_ampp);
+┌───────────────────┐
+│       vppid       │
+├───────────────────┤
+│ 10722111000001100 │
+│ 17371011000001101 │
+│ 17370911000001109 │
+└───────────────────┘
 ```
 
 ## Not an invariant
