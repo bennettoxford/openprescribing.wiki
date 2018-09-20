@@ -8,7 +8,7 @@ Then run:
 
     cd /webapps/openprescribing/openprescribing/
     . ../.venv/bin/activate
-    python manage.py fetch_and_import {year} {month} --settings=openprescribing.settings.production
+    python manage.py fetch_and_import {year} {month}
 
 
 ## Manual fetches
