@@ -17,6 +17,8 @@ Some data sources require manual fetching.  When you run the `fetch_and_import` 
 
 Once all such data sources have been fetched, the pipeline should run to completion.
 
+Note that some data sources change only infrequently and so won't need re-fetching every time. In the absence of any other information a reasonable heuristic is to look at when the data was last downloaded: if that was last month then definitely re-download it; if it hasn't changed in the last year then it can probably be safely skipped.
+
 ## Success
 
 When the pipeline has finished, a message will be sent to Slack.
