@@ -1,10 +1,10 @@
 Here I compare performance of three ways of storing prescribing data and running measures queries over them:
 
-1. Store data in Postgres but fully normalised so that instead of repeatedly storing BNF code, practice code and date strings we just store these as integer pointers to other tables. Additionally, store data on disk in (bnf code, practice, date) order so that when querying over small subsets of the BNF, as we do in our measures, the data we need is all clustered together. Finally we declare (bnf code, practice, date) as the compound primary key so we have exactly one index on the table that lets us do the queries we need.
+1. Store data in Postgres but fully normalised so that instead of repeatedly storing BNF code, practice code and date strings we just store these as integer pointers to other tables. Additionally, store data on disk in (bnf code, practice, date) order so that when querying over small subsets of the BNF, as we do in our measures, the data we need is all clustered together. Finally we declare (bnf code, practice, date) as the compound primary key so we have exactly one index on the table that lets us do the queries we need ([code here](https://github.com/ebmdatalab/openprescribing-data-experiements/blob/master/scripts/csv_to_postgres_sql.py)) .
 
-2. Exactly the same as above, but in SQLite.
+2. Exactly the same as above, but in SQLite ([code here](https://github.com/ebmdatalab/openprescribing-data-experiements/blob/master/scripts/csv_to_sqlite.py)).
 
-3. Store data in SQLite, but rather than storing each (presentation, practice, month) as an individual row we store the prescribing for each presentation as a matrix with 14,000 rows (one for each practice) and 60 columns (one for each month). Or, more precisely, for each presentation we store 4 such matrices: one for each of items, quantity, actual_cost and net_cost. We rely on other people's clever libraries to handle getting the matrices in and out of SQLite for us ([code here](https://github.com/ebmdatalab/openprescribing-data-experiements)).
+3. Store data in SQLite, but rather than storing each (presentation, practice, month) as an individual row we store the prescribing for each presentation as a matrix with 14,000 rows (one for each practice) and 60 columns (one for each month). Or, more precisely, for each presentation we store 4 such matrices: one for each of items, quantity, actual_cost and net_cost. We rely on other people's clever libraries to handle getting the matrices in and out of SQLite for us ([code here](https://github.com/ebmdatalab/openprescribing-data-experiements/tree/master/matrixstore)).
 
 After importing 5 years worth of monthly data the on-disk sizes were:
 
