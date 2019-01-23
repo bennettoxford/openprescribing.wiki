@@ -104,4 +104,31 @@ In each case, we'd like to know how the problem will be resolved, and when we ca
 
 ### Generic BNF codes and the mapping
 
-`TODO`
+We have assumed that
+
+* a VMP corresponds to a generic presentation (and conversely, that only AMPs correspond to branded presentations)
+* if an AMP corresponds to a generic presentation, its VMP will correspond to the same generic presentation
+
+However, this is not always reflected in the BNF codes from the mapping.
+
+There are 3204 VMPs with branded BNF codes.  In all of these cases, all of the VMP's AMPs also have branded BNF codes.
+
+There are 8346 VMPs with AMPs with generic BNF codes, and for 7766 of these, the BNF codes of AMPs with generic BNF codes match that of the VMP.
+
+But there are 580 VMPs where an AMP has a generic BNF code which does not match the VMP's BNF code, broken down as follows:
+
+* VMP BNF code is generic
+  * Single AMP has generic BNF code
+     * This is not the VMP's BNF code (26)
+  * Some AMPs have generic BNF codes
+     * Only some AMPs with generic BNF codes have the VMP's BNF code (51)
+     * No AMPs with generic BNF codes have the VMP's BNF code (38)
+   * All AMPs have generic BNF codes
+     * Only some AMPs have the VMP's BNF code (29)
+* VMP has no BNF code
+   * Some AMPs have generic BNF codes (283)
+   * All AMPs have generic BNF codes (114)
+   * Single AMP has generic BNF code (39)
+
+
+Of the 8346 VMP families with AMPs with 
