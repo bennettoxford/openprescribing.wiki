@@ -21,6 +21,8 @@ In a call with the BSA, we learnt:
 We get our prescribing information from the Detailed Prescribing Information dataset, which identifies presentations by BNF code.  We want to be able to map between BNF codes and SNOMED codes so that we can use the richer metadata in dm+d to provide better information on the site.
 
 * Anywhere that we display information about presentations (ie everywhere!) we want where possible to use the nice names in dm+d over the truncated BNF names
+* We want to display metadata from dm+d against presentations in the prescribing data
+  * For instance, on our [PPU by presentation pages](https://openprescribing.net/ccg/99P/0408010A0AAABAB/price_per_unit/?date=2018-10-01) we want to show a presentation's tariff category, availability restrictions, and prescribability status, all of which come from dm+d
 * We want to be able to allow analysing prescription trends by metadata in dm+d
 * We want to accurately link presentations to the Drug Tariff and NCSO concessions
 * When displaying information about dm+d objects, we want to accurately link to the analyse page for the corresponding presentations
