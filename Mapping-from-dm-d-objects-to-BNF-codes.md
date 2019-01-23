@@ -101,3 +101,7 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * [Fentanyl 100micrograms/dose nasal spray](https://openprescribing.net/dmd/vmp/16037611000001101/relationships/)
   * [Dimeticone 4% gel](https://openprescribing.net/dmd/vmp/30962611000001107/relationships/)
   * [Generic PaediaSure fibre liquid](https://openprescribing.net/dmd/vmp/3551211000001101/relationships/)
+
+### Generic BNF codes and the mapping
+
+`TODO`
