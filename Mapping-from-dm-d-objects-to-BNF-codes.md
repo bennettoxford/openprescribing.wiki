@@ -91,7 +91,7 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * eg [Zinc oxide 15% and Ichthammol 1% in Yellow soft paraffin](https://openprescribing.net/dmd/vmp/17663411000001107/relationships/)
   * This seems to only be the case for special orders
   * There are at least 23 examples of this
-* There are two BNF codes for the same VMP, and one includes "Oral Susp in its name, and the other contains "Oral Susp"
+* There are two BNF codes for the same VMP, and one includes "Oral Susp" in its name, and the other contains "Oral Soln"
   * eg [Isoniazid 50mg/5ml oral solution](https://openprescribing.net/dmd/vmp/8562611000001102/relationships/)
   * Again, this only seems to be the case for special orders
   * There are at least 26 examples of this
