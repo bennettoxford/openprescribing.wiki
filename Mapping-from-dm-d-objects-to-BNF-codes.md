@@ -63,7 +63,7 @@ In the vast majority of cases, if an AMPP has a BNF code, then this will be the 
 * Products where generic forms of the VMP are available
   * eg [Salicylic acid powder](https://openprescribing.net/dmd/vmp/4318111000001109/relationships/)
   * The whole family share the VMP's BNF code
-* Products where is apparently a missing BNF code for the VMP 
+* Products where the VMP apparently lacks a BNF code (*should these be corrected?*) 
   * eg [Noradrenaline (base) 2mg/2ml solution for infusion ampoules](https://openprescribing.net/dmd/vmp/36032511000001101/relationships/)
   * The VMP has no BNF code, but the rest of the family share a BNF code
   * Or similar examples where there is a mix of branded generics and generics
@@ -78,7 +78,7 @@ In the vast majority of cases, if an AMPP has a BNF code, then this will be the 
 * Products where only branded generics are available
   * eg [Levodopa 125mg / Carbidopa 31.25mg / Entacapone 200mg tablets](https://openprescribing.net/dmd/vmp/15457411000001105/relationships/)
   * Each AMP has its own distinct BNF code
-* Products with more than one generic BNF code
+* Products with more than one generic BNF code (*should these be corrected?*)
   * eg [Clobazam 10mg tablets](https://openprescribing.net/dmd/vmp/321272000/relationships/)
   * eg [Doxorubicin 50mg/25ml solution for injection vials](https://openprescribing.net/dmd/vmp/4700511000001101/relationships/)
   * That is, there are multiple BNF codes shared between multiple AMPs
