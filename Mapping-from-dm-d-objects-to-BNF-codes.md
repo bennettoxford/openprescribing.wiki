@@ -60,25 +60,19 @@ In the vast majority of cases, if an AMPP has a BNF code, then this will be the 
 
 * The whole family share the VMP's BNF code
   * eg [Salicylic acid powder](https://openprescribing.net/dmd/vmp/4318111000001109/relationships/)
-  * We'll map the VMP's BNF code to the VMP
 * The VMP has no BNF code, but the rest of the family share a BNF code
   * eg [Noradrenaline (base) 2mg/2ml solution for infusion ampoules](https://openprescribing.net/dmd/vmp/36032511000001101/relationships/)
-  * We'll map the family's BNF code to the VMP
 * Several AMPs share a the VMP's BNF code, and others have their own distinct BNF code
   * eg [Prazosin 2mg tablets](https://openprescribing.net/dmd/vmp/318769000/relationships/)
   * The AMPs that share the VMP's BNF code are generic, while the others are branded
-  * We'll map the VMP's BNF code to the VMP, and each of the distinct BNF codes to the corresponding AMPs
 * The VMP has no BNF code, but several AMPs share one BNF code, and others have their own distinct BNF code
   * eg [Sodium fluoride 0.05% mouthwash sugar free](https://openprescribing.net/dmd/vmp/35927011000001100/relationships/)
   * The AMPs that share the the BNF code are likely generic, while the others are branded
-  * If the AMPs share their name with the VMP, we'll map the shared BNF code to the VMP, and each of the distinct BNF codes to the corresponding AMPs; otherwise we'll map each BNF code to the corresponding AMP or AMPs
 * Each AMP has its own distinct BNF code
   * eg [Levodopa 125mg / Carbidopa 31.25mg / Entacapone 200mg tablets](https://openprescribing.net/dmd/vmp/15457411000001105/relationships/)
-  * If an AMP shares its BNF code with the VMP or if the VMP has no BNF code but the AMP shares its name with the VMP, we'll map the VMP's BNF code to the VMP and other BNF codes to the corresponding AMP; otherwise, we'll map each BNF code to the corresponding AMP
 * There are multiple BNF codes shared between multiple AMPs
   * eg [Clobazam 10mg tablets](https://openprescribing.net/dmd/vmp/321272000/relationships/)
   * eg [Doxorubicin 50mg/25ml solution for injection vials](https://openprescribing.net/dmd/vmp/4700511000001101/relationships/)
-  * We'll map each BNF code to multiple AMPs
 
 ### Problems interpreting the mapping
 
