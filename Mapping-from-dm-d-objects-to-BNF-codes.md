@@ -129,6 +129,3 @@ But there are 580 VMPs where an AMP has a generic BNF code which does not match 
    * Some AMPs have generic BNF codes (283)
    * All AMPs have generic BNF codes (114)
    * Single AMP has generic BNF code (39)
-
-
-Of the 8346 VMP families with AMPs with 
