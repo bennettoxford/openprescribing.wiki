@@ -84,12 +84,10 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * eg [Zinc oxide 15% and Ichthammol 1% in Yellow soft paraffin](https://openprescribing.net/dmd/vmp/17663411000001107/relationships/)
   * This seems to only be the case for special orders
   * There are at least 23 examples of this
-  * **Question**: can we expect the retired BNF code to be removed from the mapping?
 * There are two BNF codes for the same VMP, and one includes "Oral Susp in its name, and the other contains "Oral Susp"
   * eg [Isoniazid 50mg/5ml oral solution](https://openprescribing.net/dmd/vmp/8562611000001102/relationships/)
   * Again, this only seems to be the case for special orders
   * There are at least 26 examples of this
-  * **Question**: can we expect the BNF codes to be merged?
 * Each AMPP has the same BNF code as its VMPP
   * eg [Absorbent cotton gauze type 13 light BP 1988 sterile 90cm](https://openprescribing.net/dmd/vmp/3412311000001102/relationships/)
   * That is, BNF codes map to product packs and not to products
@@ -101,6 +99,8 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * [Fentanyl 100micrograms/dose nasal spray](https://openprescribing.net/dmd/vmp/16037611000001101/relationships/)
   * [Dimeticone 4% gel](https://openprescribing.net/dmd/vmp/30962611000001107/relationships/)
   * [Generic PaediaSure fibre liquid](https://openprescribing.net/dmd/vmp/3551211000001101/relationships/)
+
+In each case, we'd like to know how the problem will be resolved, and when we can expect this to happen.  We can easily provide a full list of problem VMPs if requested.
 
 ### Generic BNF codes and the mapping
 
