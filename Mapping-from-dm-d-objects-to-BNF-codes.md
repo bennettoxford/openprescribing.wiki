@@ -56,7 +56,7 @@ This shows that the VMP has a BNF code, and that members of the family have 3 BN
 
 ### Interpreting the mapping
 
-BNF codes are designed to be for products (VMPs and AMPs) and not for product packs, and so we want to be able to map a BNF code to one or more VMPs or AMPs.  In preference, we want to map a BNF code to VMPs not AMPs.  The notes below have some descriptions of how we can do this, but the code (when it is written!) may be clearer than the descriptions.
+BNF codes are designed to be for products (VMPs and AMPs) and not for product packs, and so we want to be able to map a BNF code to one or more VMPs or AMPs.
 
 In the vast majority of cases, if an AMPP has a BNF code, then this will be the same as the AMPP's AMP's BNF code.  There are number of patterns here:
 
