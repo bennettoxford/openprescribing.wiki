@@ -118,9 +118,9 @@ We have assumed that
 
 However, this is not always reflected in the BNF codes from the mapping.
 
-There are 3204 VMPs with branded BNF codes.  In all of these cases, all of the VMP's AMPs also have branded BNF codes.
+There are 3204 VMPs with branded BNF codes.  In all of these cases, all of the VMP's AMPs also have branded BNF codes.  For example, [this Lucozade drink](https://openprescribing.net/dmd/vmp/34032411000001105/relationships/) is mapped to a VMP although it is a brand. Its VMP name is, confusingly, "Generic Lucozade Energy Original oral solution".  *Is this going to remain the case?*  What does this mean?
 
-There are 8346 VMPs with AMPs with generic BNF codes, and for 7766 of these, the BNF codes of AMPs with generic BNF codes match that of the VMP.
+There are 8346 VMPs with AMPs with generic BNF codes, and for 7766 of these, the BNF codes of AMPs with generic BNF codes match that of the VMP. These are (presumably) what we call "ghost-branded" generics.
 
 But there are 580 VMPs where an AMP has a generic BNF code which does not match the VMP's BNF code, broken down as follows:
 
