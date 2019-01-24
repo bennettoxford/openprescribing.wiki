@@ -60,7 +60,7 @@ BNF codes are designed to be for products (VMPs and AMPs) and not for product pa
 
 In the vast majority of cases, if an AMPP has a BNF code, then this will be the same as the AMPP's AMP's BNF code.  There are number of patterns here:
 
-* Products where generic forms of the VMP are available
+* Products where only generic forms of the VMP are available
   * eg [Salicylic acid powder](https://openprescribing.net/dmd/vmp/4318111000001109/relationships/)
   * The whole family share the VMP's BNF code
 * Products where the VMP apparently lacks a BNF code (*should these be corrected?*) 
