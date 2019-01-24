@@ -85,7 +85,7 @@ In the vast majority of cases, if an AMPP has a BNF code, then this will be the 
 
 ### Problems interpreting the mapping
 
-There are around 200 VMP families for which it is not the case that if an AMPP has a BNF code, then it will be the same as the AMPP's AMP's BNF code.  We have observed some patterns here.  For instance:
+There are around 200 VMP families for which it is not the case that if an AMPP has a BNF code, then it will be the same as the AMPP's AMP's (as derived from DM+D) BNF code.  We have observed some patterns here.  For instance:
 
 * There are two BNF codes for the same VMP, and one is retired
   * eg [Zinc oxide 15% and Ichthammol 1% in Yellow soft paraffin](https://openprescribing.net/dmd/vmp/17663411000001107/relationships/)
@@ -97,7 +97,7 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * There are at least 26 examples of this
 * Each AMPP has the same BNF code as its VMPP
   * eg [Absorbent cotton gauze type 13 light BP 1988 sterile 90cm](https://openprescribing.net/dmd/vmp/3412311000001102/relationships/)
-  * That is, BNF codes map to product packs and not to products
+  * That is, these BNF codes map to product packs and not to products
   * There are 7 examples of this, and we understand from the BSA that BNF codes that mapped to product packs in the legacy system will either be retired or repurposed to map to products in the new system
 * AMPPs with generic names have the same BNF code as the corresponding VMP, while AMPPs with branded names have their own BNF code
   * eg [Beclometasone 100micrograms/dose inhaler](https://openprescribing.net/dmd/vmp/320537007/relationships/)
@@ -107,7 +107,7 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
   * [Dimeticone 4% gel](https://openprescribing.net/dmd/vmp/30962611000001107/relationships/)
   * [Generic PaediaSure fibre liquid](https://openprescribing.net/dmd/vmp/3551211000001101/relationships/)
 
-In each case, we'd like to know how the problem will be resolved, and when we can expect this to happen.  We can easily provide a full list of problem VMPs if requested.
+In each case, **we'd like to know how the problem would be resolved, and ideally when we can expect this to happen**.  We can easily provide a full list of problem VMPs if requested.
 
 ### Generic BNF codes and the mapping
 
@@ -118,7 +118,7 @@ We have assumed that
 
 However, this is not always reflected in the BNF codes from the mapping.
 
-There are 3204 VMPs with branded BNF codes.  In all of these cases, all of the VMP's AMPs also have branded BNF codes.  For example, [this Lucozade drink](https://openprescribing.net/dmd/vmp/34032411000001105/relationships/) is mapped to a VMP although it is a brand. Its VMP name is, confusingly, "Generic Lucozade Energy Original oral solution".  *Is this going to remain the case?*  What does this mean?
+There are 3204 VMPs with branded BNF codes.  In all of these cases, all of the VMP's AMPs also have branded BNF codes.  For example, [this Lucozade drink](https://openprescribing.net/dmd/vmp/34032411000001105/relationships/) is mapped to a VMP although it is a brand. Its VMP name is, confusingly, "Generic Lucozade Energy Original oral solution".  **Is this going to remain the case?  What does this mean?**
 
 There are 8346 VMPs with AMPs with generic BNF codes, and for 7766 of these, the BNF codes of AMPs with generic BNF codes match that of the VMP. These are (presumably) what we call "ghost-branded" generics.
 
