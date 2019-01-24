@@ -67,7 +67,7 @@ In the vast majority of cases, if an AMPP has a BNF code, then this will be the 
   * eg [Noradrenaline (base) 2mg/2ml solution for infusion ampoules](https://openprescribing.net/dmd/vmp/36032511000001101/relationships/)
   * The VMP has no BNF code, but the rest of the family share a BNF code
   * Or similar examples where there is a mix of branded generics and generics
-     * eg [Sodium fluoride 0.05% mouthwash sugar free]
+     * eg [Sodium fluoride 0.05% mouthwash sugar free](https://openprescribing.net/dmd/vmp/35927011000001100/relationships/)
      * The VMP has no BNF code, but several AMPs share one BNF code, and others have their own distinct BNF code
 * Products where branded generics and generics all share a VMP
   * eg [Prazosin 2mg tablets](https://openprescribing.net/dmd/vmp/318769000/relationships/)
