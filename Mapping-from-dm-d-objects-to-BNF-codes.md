@@ -102,7 +102,7 @@ There are around 200 VMP families for which it is not the case that if an AMPP h
 * AMPPs with generic names have the same BNF code as the corresponding VMP, while AMPPs with branded names have their own BNF code
   * eg [Beclometasone 100micrograms/dose inhaler](https://openprescribing.net/dmd/vmp/320537007/relationships/)
   * This seems to particularly affect inhalers
-* Here are some other examples, where in each case the BNF codes all include pack information (eg size or flavour):
+* Here are some other examples, where in each case the BNF codes all include pack information (eg size or flavour), and there are no VMP/AMPs:
   * [Fentanyl 100micrograms/dose nasal spray](https://openprescribing.net/dmd/vmp/16037611000001101/relationships/)
   * [Dimeticone 4% gel](https://openprescribing.net/dmd/vmp/30962611000001107/relationships/)
   * [Generic PaediaSure fibre liquid](https://openprescribing.net/dmd/vmp/3551211000001101/relationships/)
