@@ -20,7 +20,9 @@ psql -U prescribing -c 'CREATE DATABASE staging_new;'
 
 The backup file comes with commands which automatically create and connect to the production database. We don't want to do this so we need to remove these commands. The below grep expression should do that, but before running anything we want to double check we're doing the right thing. So run the command below and inspect the first few stanzas of SQL to make sure it's not touching the production database. 
 ```sh
-zcat prescribing.2019_02_12.sql.gz | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' | less
+zcat prescribing.2019_02_12.sql.gz \
+ | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' \
+ | less
 ```
 
 ### 4. Restore the data into the new database
@@ -29,7 +31,9 @@ Assuming the above looks good, we can proceed with the restore (in a screen/tmux
 
 ```sh
 screen -S database_restore
-time zcat prescribing.2019_02_12.sql.gz | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' | psql -U prescribing -d staging_new
+time zcat prescribing.2019_02_12.sql.gz \
+ | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' \
+ | psql -U prescribing -d staging_new
 ```
 
 ### 5. Delete all user related data
