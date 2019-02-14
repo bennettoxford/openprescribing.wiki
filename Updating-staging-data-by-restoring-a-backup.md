@@ -18,12 +18,13 @@ psql -U prescribing -c 'CREATE DATABASE staging_new;'
 
 ### 3. Double check that we're restoring into the correct database
 
-The backup file comes with commands which automatically create and connect to the production database. We don't want to do this so we need to remove these commands. The below grep expression should do that, but before running anything we want to double check we're doing the right thing. So run the command below and inspect the first few stanzas of SQL to make sure it's not touching the production database. 
+The backup file comes with commands which automatically create and connect to the production database. We don't want to do this so we need to remove these commands. The below grep expression should do that, but before running anything we want to double check we're doing the right thing. So run the command below and inspect the first few stanzas of SQL: 
 ```sh
 zcat prescribing.2019_02_12.sql.gz \
  | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' \
  | less
 ```
+Once you get to the section where specific tables are being created you ought to be in safe territory, but for everything before this make sure you read and understand what it's doing. If you're unsure, stop!
 
 ### 4. Restore the data into the new database
 
