@@ -3,3 +3,4 @@
 - Find the identifier in the URL of the doc;
 - In the openprescribing code, add an entry to the `GDOCS` setting, mapping the path of the document on openprescribing.net to the identifier;
 - Deploy!
+- any updates made to the doc will be automatically published and fetched onto OP but may not appear til cloudflare cache is cleared, either manually or automatically every 4 hours.
