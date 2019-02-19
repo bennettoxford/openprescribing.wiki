@@ -1,0 +1,4 @@
+- Write google doc;
+- Decide what url it should appear under (openprescribing.net/docs/xxxxxxx);
+- Publish doc by selecting "Publish to the Web" from the File menu then select "Publish";
+- Copy "embed" url.
