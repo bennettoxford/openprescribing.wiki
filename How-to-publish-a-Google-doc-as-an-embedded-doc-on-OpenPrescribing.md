@@ -1,4 +1,5 @@
 - Write google doc;
-- Decide what url it should appear under (openprescribing.net/docs/xxxxxxx);
 - Publish doc by selecting "Publish to the Web" from the File menu then select "Publish";
-- Copy "embed" url.
+- Find the identifier in the URL of the doc;
+- In the openprescribing code, add an entry to the `GDOCS` setting, mapping the path of the document on openprescribing.net to the identifier;
+- Deploy!
