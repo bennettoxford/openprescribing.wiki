@@ -5,6 +5,7 @@ However, as all our code is open source, you should feel free to have a think ab
 Start with reading our [blog posts about prescribing data](https://ebmdatalab.net/category/prescribing-data/), and our papers (this list last updated December 2018). Think about what you'd like to do, and get in touch with us with a proposal, and we'll be happy to talk it through with you, work out next steps, and set you up with access to our Google Cloud Services data lake.
 
 ## OpenPrescribing “Informatics Methods” Papers
+
 We publish research papers on the innovative informatics methods we have developed to run our interactive data tools.
 
 ```
@@ -21,12 +22,13 @@ http://dx.doi.org/10.1136/bmjopen-2017-019643
 Detecting Change in Comparison to Peers in NHS Prescribing Data: a Novel Application of Cumulative Sum Methodology
 Walker AJ, Bacon S, Croker R, Goldacre B. 
 BMC Medical Informatics, 2018, Volume 18, Number 1, Page 1. https://doi.org/10.1186/s12911-018-0642-6
-
+```
 
 ## OpenPrescribing “Practice Variation” Papers
 
 We publish research papers on variation in clinical practice in the NHS, across a wide range of medical fields. These papers typically include: 18 year national practice trends, corrected for population and inflation; graphs and atlases of current CCG and GP practice-level variation; 5 year GP practice-level decile trends; and regression analyses to describe factors associated with specific problematic or advantageous prescribing behaviours.
 
+```
 Trends, geographic variation, and factors associated with prescribing of gluten-free foods in English primary care: a cross sectional study
 Walker AJ, Curtis HJ, Bacon S, Croker R, Goldacre B
 BMJ Open, 2018;8:e021312. 
@@ -62,7 +64,7 @@ BMJ Open 2019;9:e026886.
 https://doi.org/10.1136/bmjopen-2018-026886
 ```
 
-##OpenPrescribing “Behaviour Change” Papers
+## OpenPrescribing “Behaviour Change” Papers
 
 We publish original research papers on how clinical practice is changed in the NHS, including interrupted time series analyses assessing clinicians’ response to new guidelines, evidence landmarks, and price shocks; RCTs and observational research on the impact of the OpenPrescribing.net tools; and research on the diffusion of innovation in primary care. 
 
