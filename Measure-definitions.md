@@ -1,6 +1,6 @@
 A `Measure` object describes how a measure is calculated, and how the calculation is displayed to users on the website.  Each measure definition is stored in a JSON object in a file in the `openprescribing/measure_definitions` directory.  This page describes the expected attributes of a `Measure` object -- if in doubt, ask a coder!
 
-#### `id`#### `id`
+#### `id`
 
 Used in URLs for pages about measures, eg https://openprescribing.net/measure/keppra/.
 
