@@ -1,20 +1,89 @@
-This page documents some of the fields on `Measure` objects.  If in doubt, talk to a coder!
+A `Measure` object describes how a measure is calculated, and how the calculation is displayed to users on the website.  Each measure definition is stored in a JSON object in a file in the `openprescribing/measure_definitions` directory.  This page describes the expected attributes of a `Measure` object -- if in doubt, ask a coder!
 
-#### `numerator_is_list_of_bnf_codes`
+#### `id`#### `id`
 
-This indicates whether the measure's numerator is computed by aggregating prescribing for a number of presentations with known BNF codes.  As of 2019_02, it is `True` for all but the `lpzomnibus` and `ghost_generics` measures.
+Used in URLs for pages about measures, eg https://openprescribing.net/measure/keppra/.
 
+#### `name`
 
-#### `numerator_bnf_codes`
+Used in page headings.
 
-This is a list of BNF codes of presentations that have appeared in the measure's numerator in the last three months.  It is used by the `measure_numerators_by_org` API endpoint, which is used to show a breakdown of presentations contributing to variation.
+#### `title`
 
-This should not be set in the measure definition file, and is populated by `import_measures`.  In most cases, `import_measures` can use the `numerator_where` and `numerator_from` fields to populate this field.  In some cases, the creator of a measure will have to set `numerator_bnf_codes_query`.
+Unused, as far as I can tell.
 
+#### `description`
 
-#### `numerator_bnf_codes_query`
+Describes briefly how the meaure is calculated.  Used on the main measure pages and in certain graph titles.
 
-This is a query that can be used to populate `numerator_bnf_codes`.  It need only be set when:
+#### `why_it_matters`
 
-* the `numerator_from` doesn't include the `normalised_prescribing_standard` table (probably because it's a view that has already aggregated prescriptions, eg [opioidome](https://github.com/ebmdatalab/openprescribing/blob/master/openprescribing/frontend/management/commands/measure_definitions/opioidome.json))
-* the measure is dependent on time (eg [sildenafil](https://github.com/ebmdatalab/openprescribing/blob/master/openprescribing/frontend/management/commands/measure_definitions/sildenafil.json), where the list of BNF codes in the numerator is time-dependent, or [lpneedles](https://github.com/ebmdatalab/openprescribing/blob/master/openprescribing/frontend/management/commands/measure_definitions/lpneedles.json), where the numerator `JOIN`s on a table containing price information, which changes in time)
+Explains why the measure matters!  Used on the main measure pages.
+
+#### `tags`
+
+A list of tags for this measure.  Available tags are listed in openprescribing/common/measure_tags.json.
+
+#### `tags_focus`
+
+Used for omnibus measures, of which `lpzomnibus` is the only example we have at the
+moment.
+
+#### `url`
+
+Not set for any current measure, but would be used for a "read more..." link on the main measure pages.
+
+#### `is_percentage`
+
+`true`/`false`, indicating whether measure ratio is a percentage (which would be the case if the numerator and denominator were both sums of items/quantities/costs, with the numerator summing over a subset of the things the denominator sums over).  This is used for certain calculations related to cost savings for cost-based measures.
+
+#### `is_cost_based`
+
+`true`/`false`, indicating whether it is meaningful to calculate cost savings.
+
+#### `low_is_good`
+
+`true`/`false`/`null`, indicating whether a low ratio is good, bad, or neither.
+
+#### `(num_or_denom)_short`
+
+Used in chart tool-tips.
+
+#### `(num_or_denom)_type`
+
+One of:
+
+* `custom` (eg `aafpercent`, bdzadq`, `lpherbal`)
+* `bnf_items` (eg `dipyridamole`, `ciclosporin`)
+* `bnf_quantity` (eg `desogestrel`, `keppra`)
+* `bnf_cost` (eg all the `lp*` measures)
+* `list_size`, `denominator_type` only (eg all the `lp*` measures, `coproxamol`)
+* `star_pu_antibiotics`, `denominator_type` only (`ktt9_antibiotics`, `ktt9_cephalosporins_star`)
+
+#### `(num_or_denom)_columns`
+
+Only required if `(num_or_denom)_type` is `custom`.
+
+#### `(num_or_denom)_from`
+
+Only required if `(num_or_denom)_type` is `custom`.
+
+#### `(num_or_denom)_where`
+
+Only required if `(num_or_denom)_type` is `custom` or `bnf_*`.
+
+#### `(num_or_denom)_is_list_of_bnf_codes`
+
+`true`/`false`.  Only required if `(num_or_denom)_type` is `custom`.  Indicates whether numerator/denominator is computed from a list of BNF codes.
+
+#### `(num_or_denom)_bnf_codes_query`
+
+Only required if `(num_or_denom)_is_list_of_bnf_codes` is explicitly set to `true`.  Used to populate `(num_or_denom)_bnf_codes`.
+
+#### `(num_or_denom)_bnf_codes`
+
+This is computed, and should not be set manually.  This is a list of BNF codes of presentations that have appeared in the measure's numerator/denominator in the last three months.  Used for the "presentations contributing to variation" page, and for the link from the measure to the analyse page.
+
+#### `analyse_url`
+
+This is computed, and should not be set manually.
