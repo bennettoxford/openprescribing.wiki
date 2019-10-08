@@ -29,6 +29,10 @@ A list of tags for this measure.  Available tags are listed in openprescribing/c
 Used for omnibus measures, of which `lpzomnibus` is the only example we have at the
 moment.
 
+#### `not_for_alerts`
+
+`true`/`false` (default: `false`), indicating whether measure should be excluded from alerts.
+
 #### `url`
 
 Not set for any current measure, but would be used for a "read more..." link on the main measure pages.
