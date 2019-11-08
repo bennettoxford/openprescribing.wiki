@@ -15,7 +15,7 @@ Then a team member with suitable permissions (probably a project-level `Owner` o
   * Click "Share dataset" halfway down
   * Enter their Google Account address under "Add members"
   * Choose "Custom" > "BigQuery Guest" from "Select a role"
-  * Click "Done"
+  * Click "Add", then click "Done"
 
 They should now be able to go to eg https://console.cloud.google.com/bigquery?project=ebmdatalab&d=public_draft&page=dataset and run queries against data in the dataset, and they should also be able to run queries over the API with Python or R or anything else.
 
