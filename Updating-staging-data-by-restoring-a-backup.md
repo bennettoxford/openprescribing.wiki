@@ -6,9 +6,10 @@ First, go to the disk partition with lots of space and download yesterday's back
 
 ```sh
 cd /mnt/volume-fra1-02/db_backups/
-gsutil cp "gs://ebmdatalab_db_backups/prescribing.2019_02_12.sql.gz" .
+gsutil cp "gs://ebmdatalab_db_backups/prescribing.2019_02_12.sql.gz" data-for-staging.sql.gz
 ```
 This grabs a file of around 15GB but should only take a few minutes over the server's connection.
+
 
 ### 2. Create database to restore into
 
@@ -20,7 +21,7 @@ psql -U prescribing -c 'CREATE DATABASE staging_new;'
 
 The backup file comes with commands which automatically create and connect to the production database. We don't want to do this so we need to remove these commands. The below grep expression should do that, but before running anything we want to double check we're doing the right thing. So run the command below and inspect the first few stanzas of SQL: 
 ```sh
-zcat prescribing.2019_02_12.sql.gz \
+zcat data-for-staging.sql.gz \
  | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' \
  | less
 ```
@@ -32,7 +33,7 @@ Assuming the above looks good, we can proceed with the restore (in a screen/tmux
 
 ```sh
 screen -S database_restore
-time zcat prescribing.2019_02_12.sql.gz \
+time zcat data-for-staging.sql.gz \
  | grep -vP '^(\\connect|CREATE DATABASE|ALTER DATABASE)' \
  | psql -U prescribing -d staging_new
 ```
@@ -70,5 +71,5 @@ DROP DATABASE staging_old;
 
 And remove the old backup file:
 ```sh
-rm prescribing.2019_02_12.sql.gz
+rm data-for-staging.sql.gz
 ```
