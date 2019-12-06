@@ -1,3 +1,4 @@
+We have written a [blog on what is the NHS dm+d](https://ebmdatalab.net/what-is-the-dmd-the-nhs-dictionary-of-medicines-and-devices/) which is useful introductory reading.
 Useful reading: https://archive.psnc.org.uk/pages/dmd.html
 
 The `dmd` app has the following models:
