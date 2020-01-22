@@ -19,6 +19,6 @@ Then a team member with suitable permissions (probably a project-level `Owner` o
 
 They should now be able to go to eg https://console.cloud.google.com/bigquery?project=ebmdatalab&d=public_draft&page=dataset and run queries against data in the dataset, and they should also be able to run queries over the API with Python or R or anything else.
 
-~~~
+---
 
 Why two roles?  Running a query involves creating a job, which is a permission which can only be granted at the project level (and so is included by `BigQuery Guest`.  All the other permissions we want to grant should only apply at the dataset level (and so are included by `BigQuery Dataset Guest`).
