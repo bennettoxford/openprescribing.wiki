@@ -12,6 +12,7 @@ Then a team member with suitable permissions (probably a project-level `Owner` o
   * Click "Save"
 * Add them to the `BigQuery DataSet Guest` role for the dataset in question
   * Go to eg https://console.cloud.google.com/bigquery?project=ebmdatalab&d=public_draft&page=dataset
+  * Make sure you have selected the dataset from the dropdown tree in the left-hand nav (eg open `ebmdatalab`, then select `public_draft`)
   * Click "Share dataset" halfway down
   * Enter their Google Account address under "Add members"
   * Choose "Custom" > "BigQuery Guest" from "Select a role"
