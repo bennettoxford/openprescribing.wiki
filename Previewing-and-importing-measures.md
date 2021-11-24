@@ -17,7 +17,7 @@ Then run the ebmbot command:
 @ebmbot op measures preview [github_url]
 ```
 
-This should respond with something like:
+This can take several minutes to run. Eventually it should respond with something like:
 ```
 Measure can be previewed at:
 https://openprescribing.net/measure/preview_lplutein/
@@ -40,7 +40,7 @@ Once the deploy has finished you can make the changes live by running:
 @ebmbot op measures recalculate [measure_id]
 ```
 
-If you've just made changes to the tags or description of an existing measure (i.e. nothing that would affect the calculated measure values) then you just the faster process:
+This may take several minutes to run. If you've just made changes to the tags or description of an existing measure (i.e. nothing that would affect the calculated measure values) then you use the faster process:
 ```
 @ebmbot op measures import [measure_id]
 ```
