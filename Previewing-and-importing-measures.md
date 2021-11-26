@@ -23,7 +23,7 @@ Measure can be previewed at:
 https://openprescribing.net/measure/preview_lplutein/
 
 When you've finished remember to delete the preview with:
-@ebmbot op measure delete_preview preview_lplutein
+@ebmbot op measures delete_preview preview_lplutein
 ```
 
 ## Deploying a measure
