@@ -60,4 +60,13 @@ To retire an existing measure:
 
 Once the pull request has been approved, please contact a member of the tech team to delete the existing measure from the OpenPrescribing site.
 
+Someone on the tech team will need to run:
+```
+ssh largeweb2.ebmdatalab.net
+sudo su ebmbot
+cd /webapps/openprescribing/openprescribing/
+source ../.venv/bin/activate
+./manage.py delete_measure --delete-live-measure [MEASURE_ID]
+```
+
 A list of retired measure PRs can be found [here](https://github.com/ebmdatalab/openprescribing/pulls?q=is%3Apr+label%3A%22retire+measure%22).
