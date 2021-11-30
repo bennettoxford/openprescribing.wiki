@@ -44,3 +44,22 @@ This may take 10 or so minutes to run. If you've just made changes to the tags o
 ```
 @ebmbot op measures import [measure_id]
 ```
+
+## Retiring measures
+
+On occasion measures may need to be retired rather than be modified.  This may be due to changes in evidence, cost base or other factor.
+
+To retire an existing measure:
+
+* In the measure definition file, click on "delete this file" (the rubbish bin icon)
+* Create a new branch named `retire_[measure_filename]`
+* On the pull request page describe the rationale for retiring the measure
+* Add the label `retire measure`
+* Add an appropriate reviewer
+* Create pull request (create a new PR for each measure retired)
+
+Once the pull request has been approved, please contact a member of the tech team to delete the existing measure from the OpenPrescribing site.
+
+A list of retired measure PRs can be found [here](https://github.com/ebmdatalab/openprescribing/pulls?q=is%3Apr+label%3A%22retire+measure%22).
+
+delete
