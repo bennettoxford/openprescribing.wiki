@@ -61,5 +61,3 @@ To retire an existing measure:
 Once the pull request has been approved, please contact a member of the tech team to delete the existing measure from the OpenPrescribing site.
 
 A list of retired measure PRs can be found [here](https://github.com/ebmdatalab/openprescribing/pulls?q=is%3Apr+label%3A%22retire+measure%22).
-
-delete
