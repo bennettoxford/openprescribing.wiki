@@ -26,6 +26,11 @@ When you've finished remember to delete the preview with:
 @ebmbot op measures delete_preview preview_lplutein
 ```
 
+To look at a preview measure for an individual PCN or practice, use the following URL format:
+ - For PCNs: `https://openprescribing.net/pcn/[pcn_code]/[preview_page_name]`
+ - For practices: `https://openprescribing.net/measure/[preview_page_name]/practice/[practice_code]/`
+
+
 ## Deploying a measure
 
 Once you're happy with the state of the preview (and have deleted it) you can merge the PR.
