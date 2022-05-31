@@ -6,8 +6,9 @@ Notifications are received on the #rss Slack channel when a new/updated concessi
 The following commands should be followed on the #technoise Slack channel
 ## Step 1: Importing
 To initiate scraping of the data from the price concession list:  
-`@ebmbot op ncso import`<br/><br/>
-A message "Command op_ncso_import succeeded" will appear when completed.
+`@ebmbot op ncso import`<br/>
+- Once completed, two message will appear confirming this.
+- **If zero new concessions are imported** this could be due to the RSS alert being sent ahead of the [PSNC page update](https://psnc.org.uk/dispensing-supply/supply-chain/generic-shortages/) - check the PSNC page and re-run the above command once the PSNC page has updated.
 ## Step 2: Report
 To get a status update from the price concession list:  
 `@ebmbot op ncso report`<br/><br/>
