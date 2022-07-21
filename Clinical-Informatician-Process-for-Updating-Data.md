@@ -10,7 +10,7 @@ The NHS BSA releases new data regarding dispensed prescription items each month 
 3. Check that the new data looks sensible on OpenPrescribing; there should be no extreme unexpected changes. Do this by looking at a few dashboards for National level data, and CCG level data for an area you are familiar with.  If the data looks unusual, discuss with the wider team to consider whether there could be any bugs in the latest import.
 
 
-4. Tag Tom Ward and/or @pipeline-team in Slack to ask that email notifications are sent to OpenPrescribing users using the workflow in [this sysadmin issue](https://github.com/ebmdatalab/sysadmin/issues/174).
+4. Use the tag `tech-support` in Slack to ask that email notifications are sent to OpenPrescribing users using the workflow in [this sysadmin issue](https://github.com/ebmdatalab/sysadmin/issues/174).
 
 
 5. Send a tweet from the OpenPrescribing Twitter account ([login via Bitwarden](https://bennettinstitute-team-manual.pages.dev/team-culture/onboarding/#team-passwords-bitwarden)) to let followers know that the new data is available, and remind them to subscribe for custom email alerts. A variation on the following [Tweet](https://twitter.com/openprescribing/status/1518488305247084545) can be used.
