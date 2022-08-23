@@ -14,7 +14,7 @@ To preview a measure first find the version of the measure file you want on Gith
 
 Then run the ebmbot command:
 ```
-@ebmbot op measures preview [github_url]
+@bennett bot op measures preview [github_url]
 ```
 
 This can take about 10 minutes to run. Eventually it should respond with something like:
@@ -23,7 +23,7 @@ Measure can be previewed at:
 https://openprescribing.net/measure/preview_lplutein/
 
 When you've finished remember to delete the preview with:
-@ebmbot op measures delete_preview preview_lplutein
+@bennett bot op measures delete_preview preview_lplutein
 ```
 
 To look at a preview measure for an individual PCN or practice, use the following URL format:
@@ -42,12 +42,12 @@ A #deploy just finished. Changes here: https://github.com/ebmdatalab/openprescri
 
 Once the deploy has finished you can make the changes live by running:
 ```
-@ebmbot op measures recalculate [measure_id]
+@bennett bot op measures recalculate [measure_id]
 ```
 
 This may take 10 or so minutes to run. If you've just made changes to the tags or description of an existing measure (i.e. nothing that would affect the calculated measure values) then you can use the much faster process:
 ```
-@ebmbot op measures import [measure_id]
+@bennett bot op measures import [measure_id]
 ```
 
 ## Retiring measures
