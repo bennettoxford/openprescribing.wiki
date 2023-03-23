@@ -1,6 +1,6 @@
 # Importing data
 
-To import the data for a given month, start a screen session on largeweb2:
+To import the data for a given month, start a screen session on largeweb2 as the `hello` user:
 
     screen -S import_{year}_{month}
 
