@@ -32,7 +32,7 @@
 
 ### 7. Writing for a Diverse Readership
 
-- **Plain English**: Aim to use plain English wherever possible. While technical language is sometimes necessary, prioritize clarity and simplicity to make the content accessible.
+- **Plain English**: Aim to use plain English wherever possible. While technical language is sometimes necessary, prioritise clarity and simplicity to make the content accessible.
 - **Jargon-Free**: Even though many readers will be pharmacists, ensure the content is understandable to anyone with a basic grasp of prescribing.
 - **Explanatory Links**: Link to explanatory articles or blogs, such as posts from the [Bennett blog](https://www.bennett.ox.ac.uk/blog/), for nuanced topics.
 
@@ -43,4 +43,4 @@
 
 ### Summary
 
-**This guide will evolve with OpenPrescribing.net's needs and its community. Regular reviews and refinements are important. Always prioritize clarity, user needs, and plain English in every measure developed.**
+**This guide will evolve with OpenPrescribing.net's needs and its community. Regular reviews and refinements are important. Always prioritise clarity, user needs, and plain English in every measure developed.**
