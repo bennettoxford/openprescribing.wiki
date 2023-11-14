@@ -16,9 +16,8 @@
 - **Interpretation**: Seeing where a specific practice falls within the deciles helps understand if they're outliers or in line with the standard.
 
 ### 4. Clearly labelled numerators and denominators 
-- **Quantity**: 
-- **Items**:  
-
+- **Interpretation**: Label measures clearly to ensure the plot and values are easy to interpret with no ambiguity. Use the "numerator_short" / "denominator_short" to clearly label the numerator/denominator values shown in the text box as you hover over a plot with curser. 
+- **Clarity**: Quantity and items should be be clearly distinguished when labelling. 
 
 ### 5. Categorising Measures
 
