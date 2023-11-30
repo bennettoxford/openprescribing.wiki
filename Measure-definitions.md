@@ -80,13 +80,13 @@ Only required if `(num_or_denom)_type` is `custom` or `bnf_*`.
 
 `true`/`false`.  Only required if `(num_or_denom)_type` is `custom`.  Indicates whether numerator/denominator is computed from a list of BNF codes.
 
-#### `(num_or_denom)_bnf_codes_query`
+#### `numerator_bnf_codes_query`
 
-Only required for custom numerators/denominators if `(num_or_denom)_is_list_of_bnf_codes` is `true`.  Used to populate `(num_or_denom)_bnf_codes`.
+Only required for custom numerators/denominators if `(num_or_denom)_is_list_of_bnf_codes` is not set to `False`.  Used to populate `numerator_bnf_codes`.
 
-#### `(num_or_denom)_bnf_codes`
+#### `numerator_bnf_codes`
 
-This is computed, and should not be set manually.  This is a list of BNF codes of presentations that have appeared in the measure's numerator/denominator in the last three months.  Used for the "presentations contributing to variation" page, and for the link from the measure to the analyse page.
+This is computed, and should not be set manually.  This is a list of BNF codes of presentations that have appeared in the measure's denominator in the last three months.  Used for the "presentations contributing to variation" page, and for the link from the measure to the analyse page.
 
 #### `analyse_url`
 
