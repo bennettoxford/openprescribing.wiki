@@ -82,7 +82,7 @@ Only required if `(num_or_denom)_type` is `custom` or `bnf_*`.
 
 #### `(num_or_denom)_bnf_codes_query`
 
-Only required if `(num_or_denom)_is_list_of_bnf_codes` is explicitly set to `true`.  Used to populate `(num_or_denom)_bnf_codes`.
+Only required for custom numerators/denominators if `(num_or_denom)_is_list_of_bnf_codes` is `true`.  Used to populate `(num_or_denom)_bnf_codes`.
 
 #### `(num_or_denom)_bnf_codes`
 
