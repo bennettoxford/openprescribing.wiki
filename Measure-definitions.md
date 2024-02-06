@@ -94,8 +94,8 @@ This is computed, and should not be set manually.
 
 #### `radar_exclude`
 
-Default=False. Should be set to true if measure should be excluded from prescribing radar e.g. measures where low isn't necessarily better - e.g. uptake of continuous glucose monitors.
+Default should be false. Should be set to true if measure should be excluded from prescribing radar e.g. measures where low isn't necessarily better - e.g. uptake of continuous glucose monitors.
 
 #### `no_analyse_url`
 
-If set to true, stops the measure having a "look at this on the analyse page" link
+Default should be false. If set to true, stops the measure having a "look at this on the analyse page" link
