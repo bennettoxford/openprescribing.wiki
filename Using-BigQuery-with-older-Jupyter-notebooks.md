@@ -35,5 +35,12 @@ As an example we're going to use the `oat_prescribing` repo, which hasn't been u
 2.  When the launcher has opened, selected a new Bash console
 <img width="353" alt="image" src="https://github.com/ebmdatalab/openprescribing/assets/18683239/0bd247fa-14f4-40e1-aeef-9cad288ed871">
 
-3.  Type `pip-compile --upgrade-package ebmdatalab` and enter by pressing `Shift+Enter`
+3.  Type `pip-compile --upgrade-package ebmdatalab` and enter by pressing `Shift+Enter` (if this leads to an error message such as `ImportError: cannot import name 'BAR_TYPES' from 'pip._internal.cli.progress_bars'` then try the command `pip install -U pip-tools` (with `Shift+Enter`) to update pip-tools first).
+4.  When this has completed, type `pip-sync` (and `Shift+Enter`)
+
+This should have updated your ebmdatalab package to the latest version (>=0.0.30)
+
+After this you *should* find that your notebooks will work as normal with BigQuery.
+
+**WARNING: do not commit your repo to GitHub is you do not have the downloaded version of .gitignore in the correct folder, as this will cause problems with the BQ service account authorisation**
 
