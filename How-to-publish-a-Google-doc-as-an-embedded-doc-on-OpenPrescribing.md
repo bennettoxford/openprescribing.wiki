@@ -4,4 +4,4 @@
 - In the openprescribing code, add an entry to the `GDOCS` setting, mapping the path of the document on openprescribing.net to the identifier;
 - Deploy!
 - any updates made to the doc will be automatically published and fetched onto OP but may not appear til cloudflare cache is cleared, either manually or automatically every 4 hours.
-- you can clear the cache via ebmbot by saying `@ebmbot op clear cache`
+- you can clear the cache via bennettbot by saying `@bennettbot op clear cache`

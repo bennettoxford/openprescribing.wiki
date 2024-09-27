@@ -12,7 +12,7 @@ Preview measures will be automatically rewritten so that they:
 
 To preview a measure first find the version of the measure file you want on Github. You can grab this by browsing your branch or if you have a PR open you can go to the Files tab, click the three dots next to the measure filename and select 'View file'.
 
-Then run the ebmbot command:
+Then run the bennettbot command:
 ```
 @bennett bot op measures preview [github_url]
 ```
@@ -68,7 +68,7 @@ Once the pull request has been approved, please contact a member of the tech tea
 Someone on the tech team will need to run:
 ```
 ssh largeweb2.ebmdatalab.net
-sudo su ebmbot
+sudo su bennettbot
 cd /webapps/openprescribing/openprescribing/
 source ../.venv/bin/activate
 ./manage.py delete_measure --delete-live-measure [MEASURE_ID]

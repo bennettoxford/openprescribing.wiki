@@ -45,7 +45,7 @@ cd /webapps/openprescribing
 source .venv38/bin/activate
 pip install wheel
 pip install -r requirements.txt
-sudo chown -R ebmbot .venv38
+sudo chown -R bennettbot .venv38
 ```
 
 Stop the app, switch the symlink, and restart
@@ -53,7 +53,7 @@ Stop the app, switch the symlink, and restart
 sudo systemctl stop app.openprescribing.*
 unlink .venv
 ln -s .venv38 .venv
-sudo chown -h ebmbot .venv
+sudo chown -h bennettbot .venv
 # Start the socket and let the socket start the service otherwise
 # it seems to cause problems
 sudo systemctl start app.openprescribing.web.socket

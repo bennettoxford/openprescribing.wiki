@@ -8,7 +8,7 @@ screen -S $(whoami)-$(date +%Y%m%d)-alerts
 
 # Other instructions may tell you to use the "hello" user. That will probably work OK, but it makes
 # more sense to run as the bot which does other similar tasks.
-sudo su ebmbot
+sudo su bennettbot
 
 cd /webapps/openprescribing/openprescribing/
 source ../.venv/bin/activate

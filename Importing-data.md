@@ -23,7 +23,7 @@ Fetching BNF code data requires solving a captcha.  When prompted:
   * `. ../.venv/bin/activate`
   * `./manage.py fetch_bnf_codes [JSESSIONID]`
 * when this finishes, hit <enter> in the other session
-* detach from the screen session, and wait for ebmbot to report in Slack
+* detach from the screen session, and wait for bennettbot to report in Slack
 
 ## Success
 
