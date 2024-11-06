@@ -74,4 +74,4 @@ source ../.venv/bin/activate
 ./manage.py delete_measure --delete-live-measure [MEASURE_ID]
 ```
 
-A list of retired measure PRs can be found [here](https://github.com/ebmdatalab/openprescribing/pulls?q=is%3Apr+label%3A%22retire+measure%22).
+A list of retired measure PRs can be found [here](https://github.com/ebmdatalab/openprescribing/pulls?q=is%3Apr+label%3Aretire-measure).
