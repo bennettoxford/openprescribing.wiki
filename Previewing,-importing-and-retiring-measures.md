@@ -59,7 +59,7 @@ To retire an existing measure:
 * In the measure definition file, click on "delete this file" (the rubbish bin icon)
 * Create a new branch named `retire_measure__[measure_filename]`
 * On the pull request page describe the rationale for retiring the measure
-* Add the label `retire measure`
+* Add the label `retire-measure`
 * Add an appropriate reviewer
 * Create pull request (create a new PR for each measure retired)
 
