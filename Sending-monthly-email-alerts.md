@@ -16,6 +16,19 @@ source ../.venv/bin/activate
 ./manage.py send_monthly_alerts
 ```
 
+Operating inside a screen session allows you to deattach and reattach from the session later, without interrupting the script. This includes from a fresh SSH connection if your connection gets interrupted. For example:
+
+```
+Sent org bookmark alert to ['xxx@example.com'] about 21049
+client_loop: send disconnect: Broken pipe
+$
+ssh largeweb2.ebmdatalab.net
+# list screen sessions
+screen -ls
+# reattach (if more than one session, specify the name)
+screen -r
+```
+
 ### Important notes
  * The process can take many hours (more than 24) to run because of the number of relatively slow chart images it generates.
  * You will see a number of errors appearing in the console (see example below). These are of two sorts:
