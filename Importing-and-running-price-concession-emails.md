@@ -36,3 +36,5 @@ Following month end occasionally some price concessions might be increased. [For
 
 These should be added into this CSV file with the updated price:
 https://github.com/bennettoxford/openprescribing/blob/main/openprescribing/pipeline/management/commands/supplementary_files/fetch_and_import_ncso_concessions/manually_added_concessions.csv
+
+Then run `@Bennett_Bot op ncso import` to import them for use with the alerts.
