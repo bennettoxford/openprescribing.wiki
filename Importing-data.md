@@ -11,20 +11,6 @@ Then run:
     python manage.py fetch_and_import {year} {month}
 
 
-## Manual fetches
-
-Fetching BNF code data requires solving a captcha.  When prompted:
-
-* visit https://applications.nhsbsa.nhs.uk/infosystems/data/showDataSelector.do?reportId=126
-* solve the captcha
-* get the JSESSIONID cookie
-* in a new session (not a screen session):
-  * `cd /webapps/openprescribing/openprescribing/`
-  * `. ../.venv/bin/activate`
-  * `./manage.py fetch_bnf_codes [JSESSIONID]`
-* when this finishes, hit <enter> in the other session
-* detach from the screen session, and wait for bennettbot to report in Slack
-
 ## Success
 
 When the pipeline has finished (after about 24 hours) a message will be sent to Slack.
